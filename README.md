@@ -1,16 +1,28 @@
-## Hi there 👋
+## Привет! 👋
+Меня зовут Евгения, я - фронтенд-разработчик из Новосибирска.
 
-<!--
-**EvgeniaSkasyrskaya/EvgeniaSkasyrskaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Мой стек:   
+##
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+##
 
-Here are some ideas to get you started:
+### Также работаю со следующими инструментами:
+##
+- сборщики WebPack и Vite
+- система контроля версий Git
+- Postman
+- Figma, Storybook, PerfectPixel
+- фреймворки для написания тестов Jest и Cypress
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##
+
+### Мои контакты:
+
+[Telegram](https://t.me/skasyrskaya_e)
+
+Почта:   
+ev.skasyrskaya@gmail.com
